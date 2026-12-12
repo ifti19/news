@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>For Paruu, from Doreamon</title>
+  <meta name="claude:search"
+    content="A 3D animated friendship surprise from Ifti to Aparna in light maroon and blue. Visitors say yes, enter a code, then move page by page through a greeting, a spinning photo ring and an envelope letter.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Lobster+Two:wght@700&family=Quicksand:wght@500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="paruu.css">
+</head>
+
+<body>
+  <div id="photo-background" aria-hidden="true">
+    <div class="photo-background-layer" id="background-photo-a"></div>
+    <div class="photo-background-layer" id="background-photo-b"></div>
+  </div>
+  <main>
+    <section class="on">
+      <div class="big heart-gif"><img src="heart-love.gif" alt="Animated heart character"></div>
+      <h1>Hey Paruu!</h1>
+      <p>Do you want a surprise?</p>
+      <div><button data-go="2">Yes!!</button><button data-go="1">No!!</button></div>
+    </section>
+    <section>
+      <div class="big"><img src="taz.gif" alt="Taz shouting"></div>
+      <h1>Noooo!!!</h1>
+      <p>Your Doreamon worked hard on this. Try again.</p>
+      <button data-go="0">Go back</button>
+    </section>
+    <section>
+      <div class="glass">
+        <h2>Secret code</h2>
+        <p id="hint" aria-live="polite"></p>
+        <div id="dots"></div>
+        <div class="pad" id="pad"></div>
+      </div>
+    </section>
+    <section>
+      <div class="big love-gif"><img src="love-illustration.gif" alt="Illustration of a character surrounded by hearts">
+      </div>
+      <h1>Aparna</h1>
+      <div class="glass">
+        <p>My Paruu, this little world is for you.<br>Maroon for you, blue for me.</p>
+      </div>
+      <button data-go="4">See our memories</button>
+    </section>
+    <section>
+      <h2>Paruu &amp; Doreamon</h2>
+      <div class="stage" id="stage">
+        <div class="ring" id="ring"></div>
+      </div>
+      <div><button data-turn="1" aria-label="Previous photo">‹</button><button data-turn="-1"
+          aria-label="Next photo">›</button></div>
+      <button data-go="5">One more thing</button>
+    </section>
+    <section>
+      <h2>A letter for you</h2>
+      <button class="env" id="env" aria-label="Open the letter"><b>💗</b><i></i></button>
+      <p>Tap the envelope</p>
+      <div class="glass" id="letter">
+        <div class="letter-copy" id="words">
+          <p><strong>To My Dearest Paruu, 💗</strong></p>
+          <p>Some people come into our lives unexpectedly, and somehow, they become a beautiful part of our everyday
+            life. You are one of those people to me.</p>
+          <p>I don't know exactly how our friendship started, but I'm genuinely glad it did. From random conversations
+            to silly jokes, from laughing over the smallest things to sharing little moments, every bit of it has become
+            special to me.</p>
+          <p>I may not be the best at expressing my feelings, and sometimes I might not say things that I actually feel.
+            But I want you to know that your friendship means a lot to me. Thank you for being yourself, for making
+            ordinary days a little more special, and for being someone I can call my bestie.</p>
+          <p>I don't know what the future holds or where life will take us. We might get busy, have fewer conversations,
+            or make countless new memories with other people. But I sincerely hope that we never become strangers.</p>
+          <p>This little gift isn't something extraordinary. It's just a small reminder of a friendship that I genuinely
+            want to keep. Whenever you see it, I hope you remember that somewhere, there is a Doraemon who is really
+            grateful to have a Paruu like you in his life.</p>
+          <p><strong>Stay happy, keep smiling, and never change the beautiful person you are.</strong></p>
+          <p>Here's to our friendship, our silly conversations, our countless memories, and all the moments yet to come.
+          </p>
+          <p><strong>With lots of friendship and care,</strong></p>
+          <p><strong>Your Doraemon 🐼💙</strong></p>
+          <p class="handwritten-note"><em>No matter how many gadgets Doraemon has, having a friend like Paruu will
+              always be one of his favourite things. 💙</em></p>
+        </div>
+        <button data-go="6">Last page</button>
+      </div>
+    </section>
+    <section>
+      <div class="big love-gif"><img src="friends.gif" alt="Illustration of a character surrounded by hearts"></div>
+      <h1>Best Friends forever</h1>
+      <p>Aparna &amp; Ifti</p>
+      <button data-go="0">Watch again</button>
+    </section>
+  </main>
+  <script src="paruu.js"> </script>
+</body>
+
+</html>
