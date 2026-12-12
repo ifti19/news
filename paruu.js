@@ -1,16 +1,16 @@
     const CODE = "19713";
     const HINT = "Hint: {Mix the days that we called us bff before everyone on July} and {your favourites}.";
-    const INTRO_TRACK = "paruu/intro.mp3";
-    const LETTER_TRACK = "paruu/letter.MP3";
+    const INTRO_TRACK = "intro.mp3";
+    const LETTER_TRACK = "letter.MP3";
     const PHOTOS = [
       {src: "", text: "Our first photo"},
       {src: "", text: "That silly day"},
-      {src: "paruu/paruu_white_selfie.jpg", text: "Paruu’s smile"},
+      {src: "paruu_white_selfie.jpg", text: "Paruu’s smile"},
       {src: "", text: "Partners in crime"},
       {src: "", text: "Best day ever"},
       {src: "", text: "Forever friends"}
     ];
-    const BACKGROUND_PHOTOS = ["paruu/paruu_mirror.jpg", "paruu/paruu_pnk_drs.jpg", "paruu/paruu_child.jpg", "paruu/paruu_vintage.jpg"];
+    const BACKGROUND_PHOTOS = ["paruu_mirror.jpg", "paruu_pnk_drs.jpg", "paruu_child.jpg", "paruu_vintage.jpg"];
 
     const $ = id => document.getElementById(id);
     const all = q => document.querySelectorAll(q);
