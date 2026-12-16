@@ -7,7 +7,7 @@
       {src: "", text: "That silly day"},
       {src: "paruu_white_selfie.jpg", text: "Paruu’s smile"},
       {src: "", text: "Partners in crime"},
-      {src: "", text: "Best day ever"},
+      {src: "paruu_st.jpg", text: "Best day ever"},
       {src: "", text: "Forever friends"}
     ];
     const BACKGROUND_PHOTOS = ["paruu_mirror.jpg", "paruu_pnk_drs.jpg", "paruu_child.jpg", "paruu_vintage.jpg"];
